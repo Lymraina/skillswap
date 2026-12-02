@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">SkillSwap</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_post">Post</string>
+    <string name="nav_matches">Matches</string>
+    <string name="nav_swaps">My Swaps</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="discover_title">SkillSwap</string>
+    <string name="discover_subtitle">Trade skills with fellow students</string>
+    <string name="search_placeholder">Search guitar, Python, Photoshop…</string>
+    <string name="clear_search">Clear search</string>
+    <string name="request_swap">Request Swap</string>
+    <string name="swap_requested">Requested</string>
+    <string name="your_post_badge">Your Post</string>
+    <string name="can_teach_label">CAN TEACH</string>
+    <string name="wants_to_learn_label">WANTS TO LEARN</string>
+    <string name="empty_discover_title">No matching skills found</string>
+    <string name="empty_discover_subtitle">Try another keyword or switch categories to explore more student skills.</string>
+    <string name="clear_filters">Reset Filters</string>
+
+    <string name="post_title">Post a Skill</string>
+    <string name="post_subtitle">Share what you can teach and what you want to learn next</string>
+    <string name="field_can_teach">I can teach</string>
+    <string name="field_can_teach_hint">e.g. Python, Guitar, UI Design</string>
+    <string name="field_want_to_learn">I want to learn</string>
+    <string name="field_want_to_learn_hint">e.g. Spanish, Photoshop, Tennis</string>
+    <string name="field_category">Category</string>
+    <string name="field_description">Short description</string>
+    <string name="field_description_hint">Share your level, teaching style, or what you hope to build together…</string>
+    <string name="field_availability">Availability</string>
+    <string name="field_availability_hint">e.g. Weekends, weekday evenings</string>
+    <string name="submit_post">Publish Skill Post</string>
+
+    <string name="matches_title">Smart Matches</string>
+    <string name="matches_subtitle">Students whose skills align with yours</string>
+    <string name="perfect_match_badge">Perfect Match</string>
+    <string name="great_match_badge">Skill Match</string>
+    <string name="empty_matches_title">No matches yet</string>
+    <string name="empty_matches_subtitle">Add skills you offer and want to learn in your Profile to unlock automatic matches.</string>
+    <string name="go_to_profile">Update My Skills</string>
+
+    <string name="swaps_title">My Swaps</string>
+    <string name="swaps_subtitle">Manage incoming requests and active skill exchanges</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_accepted">Accepted</string>
+    <string name="filter_completed">Completed</string>
+    <string name="action_accept">Accept</string>
+    <string name="action_decline">Decline</string>
+    <string name="action_complete">Mark as Completed</string>
+    <string name="empty_swaps_title">No swaps here yet</string>
+    <string name="empty_swaps_subtitle">Browse Discover or Matches and send a swap request to get started.</string>
+    <string name="explore_skills">Explore Skills</string>
+
+    <string name="profile_title">My Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="skills_i_offer">Skills I Offer</string>
+    <string name="skills_i_want">Skills I Want to Learn</string>
+    <string name="add_skill_placeholder">Add a skill…</string>
+    <string name="add_button">Add</string>
+    <string name="stat_swaps_completed">Swaps Done</string>
+    <string name="stat_rating">Rating</string>
+    <string name="stat_posts">My Posts</string>
+
+    <string name="modal_request_title">Request a Skill Swap</string>
+    <string name="modal_message_label">Personal message</string>
+    <string name="modal_message_hint">Introduce yourself and suggest a time to meet…</string>
+    <string name="modal_your_offer_label">Skill you\'ll offer in return</string>
+    <string name="modal_send">Send Request</string>
+    <string name="modal_cancel">Cancel</string>
+    <string name="modal_save">Save Changes</string>
+
+    <string name="cd_search">Search skills</string>
+    <string name="cd_clear">Clear input</string>
+    <string name="cd_remove_skill">Remove skill</string>
+    <string name="cd_add_skill">Add skill</string>
+    <string name="cd_edit_profile">Edit profile details</string>
+    <string name="cd_swap_arrows">Skill swap direction</string>
+    <string name="cd_clock">Availability</string>
+    <string name="cd_star">Rating star</string>
+</resources>
